@@ -69,7 +69,7 @@ propcache==0.4.1
 proto-plus==1.26.1
 protobuf==6.32.0
 psutil==5.9.8
-psycopg2-binary==2.9.10
+psycopg2-binary==2.9.11
 pyasn1==0.6.1
 pyasn1_modules==0.4.2
 pycparser==2.22
